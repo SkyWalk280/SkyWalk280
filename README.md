@@ -1,4 +1,4 @@
-# Hi there, I'm 👋
+# Hi there, I'm Anthony👋
 
 I'm a Computer Science enthusiast with a strong interest in **systems programming**, **compilers**, and **computer architecture**. I enjoy understanding how software works at a low level and building things from the ground up.
 
